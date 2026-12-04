@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Who Owes You</title>
+</head>
+<body>
+<h1>Who Owes You</h1>
+<p>Ramesh - 5000 - For Bike</p>
+<p>Priya - 2000 - For Tiffin</p>
+
+<div id="list"></div>
+<h3 id="total">Total: 7000</h3>
+
+<input id="name" placeholder="Whom to add?">
+<input id="amount" placeholder="How much?">
+<input id="reason" placeholder="Reason?">
+<button onclick="add()">Add</button>
+
+<script>
+let total = 7000;
+function add() {
+  let n = document.getElementById("name").value;
+  let a = document.getElementById("amount").value;
+  let r = document.getElementById("reason").value;
+  document.getElementById("list").innerHTML += "<p>" + n + " - " + a + " - " + r + "</p>";
+  total = total + Number(a);
+  document.getElementById("total").innerText = "Total: " + total;
+}
+</script>
+</body>
+</html>
